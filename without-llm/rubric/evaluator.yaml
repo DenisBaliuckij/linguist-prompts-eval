@@ -1,0 +1,7 @@
+name: rubric
+description: EVALUATION.md rubric signals in the prompt text (ASP/Clingo, data-logic separation, helpers, constraints)
+needs_llm: false
+applies_to: [lemmatizer]
+produces: [signals]
+command: [python3, run.py]
+timeout: 30

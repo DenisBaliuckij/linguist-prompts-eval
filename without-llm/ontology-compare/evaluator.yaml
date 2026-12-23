@@ -1,0 +1,8 @@
+name: ontology-compare
+description: What the produced ontology is missing or gets wrong vs the reference in the lab
+needs_llm: false
+applies_to: [ontology]
+consumes: [artifact.ontology]
+produces: [compare_ontology]
+command: [python3, run.py]
+timeout: 300

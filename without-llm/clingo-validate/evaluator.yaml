@@ -1,0 +1,8 @@
+name: clingo-validate
+description: Every fenced code block of the output parses and grounds under Clingo
+needs_llm: false
+applies_to: [lemmatizer]
+consumes: [artifact.code_blocks]
+produces: [clingo]
+command: [python3, run.py]
+timeout: 120

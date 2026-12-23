@@ -1,0 +1,9 @@
+name: unilemma-baseline
+description: The lab's universal lemmatizer (UNILEMMA_URL) scored on the same gold, for comparison
+needs_llm: false
+applies_to: [lemmatizer]
+consumes: [gold]
+produces: [unilemma]
+command: [python3, run.py]
+timeout: 300
+requires_env: [UNILEMMA_URL]

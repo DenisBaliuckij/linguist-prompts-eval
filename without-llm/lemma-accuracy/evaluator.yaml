@@ -1,0 +1,8 @@
+name: lemma-accuracy
+description: Execute the lemmatizer on held-out gold (UD test split, else lingua-rules paradigms); token-level success rate
+needs_llm: false
+applies_to: [lemmatizer]
+consumes: [artifact.lemmatizer]
+produces: [quality, gold]
+command: [python3, run.py]
+timeout: 900

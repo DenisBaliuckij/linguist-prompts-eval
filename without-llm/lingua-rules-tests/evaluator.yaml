@@ -1,0 +1,7 @@
+name: lingua-rules-tests
+description: lingua-rules golden paradigm tests for the prompt's language (grounding step, informational)
+needs_llm: false
+applies_to: [lemmatizer]
+produces: [lingua_rules]
+command: [python3, run.py]
+timeout: 400

@@ -1,0 +1,1 @@
+lemma(F) :- form(F).

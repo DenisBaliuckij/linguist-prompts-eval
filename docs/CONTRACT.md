@@ -73,7 +73,8 @@ to **stderr**, which the runner keeps as the evaluator's log), or when `status` 
 | `artifact.ontology`, `artifact.rules`, `artifact.usecases` | `generate-artifact`, or `--artifact KIND=FILE` | The produced ontology JSON / Clingo rules / use-case text (a file; fenced blocks are extracted). |
 | `quality`, `gold` | `lemma-accuracy` | Scoring details; the gold `form→lemma` cases used (JSON file). |
 | `clingo` | `clingo-validate` | `{lp_blocks, clingo_parsed, clingo_failed}`. |
-| `compare` | `ontology-compare`, `rules-compare` | `{kind, target, ok, missing, wrong, note}`. |
+| `compare_ontology`, `compare_usecases`, `compare_rules` | `ontology-compare`, `usecases-compare`, `rules-compare` | `{kind, target, ok, missing, wrong, note}`; metric `conformance_ok` 1/0. |
+| `lingua_rules`, `signals`, `unilemma`, `test` | `lingua-rules-tests`, `rubric`, `unilemma-baseline`, `llm-tests` | As in the harness report. |
 
 ## Writing an evaluator
 

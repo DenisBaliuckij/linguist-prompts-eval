@@ -1,0 +1,8 @@
+name: rules-compare
+description: What the produced rule set is missing or gets wrong vs the reference in the lab
+needs_llm: false
+applies_to: [rules]
+consumes: [artifact.rules]
+produces: [compare_rules]
+command: [python3, run.py]
+timeout: 300

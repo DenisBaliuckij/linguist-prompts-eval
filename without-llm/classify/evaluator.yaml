@@ -1,0 +1,7 @@
+name: classify
+description: What the prompt produces (lemmatizer / ontology / rules / use cases, or a stage prompt) and its language
+needs_llm: false
+applies_to: "*"
+produces: [prompt.kinds, prompt.iso, prompt.iso_src, prompt.stage, prompt.detected_kind, prompt.reason, prompt.prompt_kind]
+command: [python3, run.py]
+timeout: 60
