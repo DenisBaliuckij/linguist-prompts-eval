@@ -1,0 +1,5 @@
+name: classify
+needs_llm: false
+applies_to: "*"
+produces: [prompt.kinds, prompt.iso, prompt.stage]
+command: [python3, run.py]

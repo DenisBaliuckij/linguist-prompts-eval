@@ -1,0 +1,4 @@
+name: always
+needs_llm: false
+applies_to: "*"
+command: [python3, run.py]

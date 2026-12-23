@@ -1,0 +1,7 @@
+name: gen
+needs_llm: true
+applies_to: [lemmatizer]
+produces: [artifact.lemmatizer]
+command: [python3, run.py]
+repeat: env:LP_RUNS
+select_best_by: [acc]

@@ -1,0 +1,6 @@
+name: score
+needs_llm: false
+applies_to: [lemmatizer]
+consumes: [artifact.lemmatizer]
+produces: [quality]
+command: [python3, run.py]
