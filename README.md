@@ -39,6 +39,8 @@ python -m lpeval check    # проверка манифестов
 список расхождений онтологий/правил с эталоном и таблица «как классифицирован каждый промпт». Код выхода 1,
 если хотя бы один промпт не прошёл.
 
+> **Безопасность.** `lemma-accuracy` и `llm-tests` выполняют код, написанный моделью (или присланный вами): в отдельном процессе с таймаутом, но с правами вашего пользователя. Оценивайте чужие и сгенерированные артефакты в контейнере или изолированной среде.
+
 ## Настройки (переменные окружения)
 
 | Переменная | Значение |
@@ -90,6 +92,8 @@ lemmatizer=FILE PROMPT` to score a hand-written artifact with no model. The repo
 merge requests; the exit code is 1 when any prompt does not pass. Configuration is by environment variables (table
 above). To add an evaluator, drop a folder with a manifest and a script into either directory — see the example above
 and [docs/CONTRACT.md](docs/CONTRACT.md).
+
+**Security:** `lemma-accuracy` and `llm-tests` execute model-written (or user-supplied) code — in a separate process with a timeout, but with your user's permissions. Evaluate untrusted or generated artifacts inside a container or another sandbox.
 
 `tools/parity_check.py` compares this runner with the original harness scripts on the same artifacts.
 
