@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lpeval"
+version = "0.1.0"
+description = "Prompt evaluation for linguist-prompts: a runner that executes evaluator scripts (with and without an LLM)"
+requires-python = ">=3.8"
+dependencies = ["PyYAML>=5.4"]
+optional-dependencies = { clingo = ["clingo>=5.6"], test = ["pytest>=7"] }
+
+[project.scripts]
+lpeval = "lpeval.cli:main"
+
+[tool.setuptools]
+packages = ["lpeval", "lpeval_common"]
+package-dir = { "lpeval" = "lpeval", "lpeval_common" = "lib/lpeval_common" }
