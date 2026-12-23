@@ -1,0 +1,5 @@
+name: p2
+needs_llm: false
+applies_to: "*"
+produces: [same]
+command: [python3, run.py]

@@ -1,0 +1,6 @@
+name: a
+needs_llm: false
+applies_to: "*"
+consumes: [kb]
+produces: [ka]
+command: [python3, run.py]

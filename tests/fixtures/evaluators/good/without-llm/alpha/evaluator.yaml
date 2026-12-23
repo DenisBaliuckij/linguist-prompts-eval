@@ -1,0 +1,9 @@
+name: alpha
+description: test evaluator
+needs_llm: false
+applies_to: [lemmatizer]
+consumes: [artifact.lemmatizer]
+produces: [quality]
+command: [python3, run.py]
+timeout: 30
+requires_env: [LP_UD_GOLD]

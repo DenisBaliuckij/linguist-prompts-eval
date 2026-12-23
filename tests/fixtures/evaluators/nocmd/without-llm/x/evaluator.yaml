@@ -1,0 +1,3 @@
+name: x
+needs_llm: false
+applies_to: "*"

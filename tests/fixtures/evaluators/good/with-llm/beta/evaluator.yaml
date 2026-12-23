@@ -1,0 +1,7 @@
+name: beta
+needs_llm: true
+applies_to: "*"
+produces: [artifact.lemmatizer]
+command: [python3, run.py]
+repeat: env:LP_RUNS
+select_best_by: [lemma_accuracy]

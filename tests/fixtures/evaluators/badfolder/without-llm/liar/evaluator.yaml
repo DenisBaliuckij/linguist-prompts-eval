@@ -1,0 +1,4 @@
+name: liar
+needs_llm: true
+applies_to: "*"
+command: [python3, run.py]
