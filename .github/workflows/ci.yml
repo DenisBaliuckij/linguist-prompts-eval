@@ -8,15 +8,14 @@ jobs:
   test:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
         python: ["3.8", "3.12"]
+    container: python:${{ matrix.python }}-slim
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: ${{ matrix.python }}
       - name: Install
-        run: pip install PyYAML pytest "clingo>=5.6"
+        run: pip install --no-cache-dir PyYAML pytest "clingo>=5.6"
       - name: Evaluator manifests
         run: PYTHONPATH=lib:. python -m lpeval check
       - name: Tests (no model, no network)
