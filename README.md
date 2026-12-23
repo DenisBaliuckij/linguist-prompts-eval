@@ -97,4 +97,4 @@ and [docs/CONTRACT.md](docs/CONTRACT.md).
 
 `tools/parity_check.py` compares this runner with the original harness scripts on the same artifacts.
 
-License: [CC BY 4.0](LICENSE), as linguist-prompts.
+License: [MIT](LICENSE).
