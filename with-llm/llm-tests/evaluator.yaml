@@ -1,0 +1,8 @@
+name: llm-tests
+description: The model writes form->lemma cases and a Clingo driver per case for the produced rules; drivers are executed and scored
+needs_llm: true
+applies_to: [lemmatizer]
+consumes: [artifact.code_blocks, clingo]
+produces: [test]
+command: [python3, run.py]
+timeout: 900

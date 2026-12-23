@@ -1,0 +1,9 @@
+name: generate-lemmatizer
+description: Send the prompt to the model (code-prefill recipe for reasoning models) and keep the lemmatizer it writes; best of LP_RUNS
+needs_llm: true
+applies_to: [lemmatizer]
+produces: [artifact.lemmatizer, artifact.code_blocks, artifact.output]
+command: [python3, run.py]
+timeout: 1800
+repeat: env:LP_RUNS
+select_best_by: [lemma_accuracy, llm_test_accuracy]

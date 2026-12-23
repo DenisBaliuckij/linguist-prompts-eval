@@ -1,0 +1,9 @@
+name: generate-artifact
+description: Send the prompt to the model and keep the ontology / rules / use-case artifact it writes; best of LP_RUNS
+needs_llm: true
+applies_to: [ontology, rules, usecases]
+produces: [artifact.ontology, artifact.rules, artifact.usecases]
+command: [python3, run.py]
+timeout: 1800
+repeat: env:LP_RUNS
+select_best_by: [conformance_ok]
